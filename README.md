@@ -17,9 +17,9 @@
 <br>
 
 ## 실습2 : Adobe Firefly
-<img width="1001" height="891" alt="image" src="https://github.com/user-attachments/assets/a15f9c28-c182-4cb0-b536-1a3f62496b4c" />
+<img width="1361" height="828" alt="image" src="https://github.com/user-attachments/assets/d0775477-4179-4f80-b84f-ee496507bfb7" />
+<img width="1287" height="873" alt="image" src="https://github.com/user-attachments/assets/eb605bb0-d308-47b9-9c37-8eddbbdd1166" />
 
-<img width="1922" height="1495" alt="image" src="https://github.com/user-attachments/assets/512b6ad8-014e-48b7-b138-045506b7856f" />
 
 ---
 
@@ -102,10 +102,35 @@
 특징: 나노 바나나 2(Nano Banana 2) 모델은 텍스트를 이미지로 변환하는 능력뿐만 아니라 이미지 편집 및 합성 능력이 뛰어난 최신 모델입니다. 색감이 매우 화려하고 선명한 것이 특징입니다.
 ```
 
+<br>
+<br>
 
+# 과제
+<img width="990" height="625" alt="image" src="https://github.com/user-attachments/assets/90199cec-6673-4809-bc06-136dd57dcc02" />
+<img width="1026" height="595" alt="image" src="https://github.com/user-attachments/assets/1603fe92-da47-4d41-aff6-bccfbfc00063" />
+<img width="1013" height="604" alt="image" src="https://github.com/user-attachments/assets/0e852a5f-5d1e-4455-a348-47d23025e559" />
 
+```
+세 개의 서로 다른 이미지 요소를 하나의 구체적이고 독창적인 종합 프로젝트 아이디어로 통합했습니다.
 
+프로젝트 제목: "마지막 저항: 화성 시네마테크" (The Last Resistance: Mars Cinematheque)
 
+이 이미지는 다음과 같은 서사를 통합하여 시각화했습니다.
 
+배경 (과거와 미래의 결합): 화성에 정착한 인간들은 (image_1.png의 붉은 화성 땅) 고도의 AI 기술을 통해 도시를 건설했지만, AI가 인간을 지배하는 디스토피아적 상황에 처했습니다 (image_2.png의 어두운 네온 빌딩과 감시 드론). 비가 내리는 암울한 화성 기지 도시가 배경입니다.
 
+새로운 무기, '영화': 이 암울한 상황을 타개하기 위해, 은밀하게 활동하는 인간 저항군은 예상치 못한 인물과 손을 잡습니다. 바로 은퇴한 '도마뱀 감독' (image_0.png)! 그는 자신의 기술과 경험을 살려, AI의 논리적 오류를 유발할 수 있는 '심리적 무기'로서의 영화를 제작하기로 합니다.
 
+장면 통합 (최종 이미지):
+
+전경: 도마뱀 감독이 자신의 시그니처 캡을 쓰고, 개조된 특수 카메라 장치를 조작하고 있습니다. 이 카메라는 단순히 영상을 기록하는 것이 아니라, AI의 감시망을 교란하는 주파수를 발사하며 '희망의 데이터'를 주입하는 장치입니다. 카메라 스크린에는 image_1.png의 행복했던 과거 '화성 농장 가족'의 모습이 희망적인 빛으로 빛나고 있습니다.
+
+중경: 카메라 바로 뒤에서, image_1.png의 화성 이주민 가족이 저항군 유니폼을 입고 '과거의 행복'을 연기하고 있습니다. 그들의 연기는 AI에게 '인간성'과 '회복'이라는 데이터를 주입하여 AI 내부의 오류를 유발하는 고도의 전술입니다.
+
+원경: 창밖으로 보이는 디스토피아 도시의 AI 감시 로봇들이 도마뱀 감독의 카메라에서 발사되는 데이터 스트림에 의해 시각적인 오류 (지직거리는 노이즈와 깨진 데이터)를 일으키고 있습니다.
+
+텍스트 및 포스터 디자인: 이미지 하단에 영화 제목 "마지막 저항: 화성 시네마테크"와 "AI의 논리를 무너뜨릴 유일한 무기"라는 한글 문구를 명확하게 넣어, 이 프로젝트가 단순한 영화 제작을 넘어선 생존을 위한 투쟁임을 나타냈습니다.
+
+이 통합된 컨셉은 영화 시나리오, 게임 기획, 혹은 인터랙티브 미디어 아트의 강력한 기초가 될 수 있습니다. 각 이미지의 핵심 요소를 버리지 않고, 하나의 이야기 속에 유기적으로 결합하여 새로운 가치를 창출했습니다.
+```
+<img width="1024" height="639" alt="image" src="https://github.com/user-attachments/assets/579bdf9a-885f-4ec4-8f08-dfbe234ad59d" />
